@@ -116,3 +116,11 @@ jobs:
     permissions:
       contents: read
       packages: write
+
+  docker-demo:
+    needs: release
+    if: ${{ !inputs.dry_run }}
+    uses: ./.github/workflows/docker-demo.yml
+    secrets: inherit
+    permissions:
+      contents: read
