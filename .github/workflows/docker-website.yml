@@ -92,7 +92,7 @@ jobs:
     steps:
     - name: Trigger DigitalOcean deploy
       run: |
-        curl -s -X POST \
+        curl -sS --fail-with-body -X POST \
         "https://api.digitalocean.com/v2/apps/${{ secrets.DIGITALOCEAN_APP_ID }}/deployments" \
         -H "Authorization: Bearer ${{ secrets.DIGITALOCEAN_API_TOKEN }}" \
         -H "Content-Type: application/json" \
