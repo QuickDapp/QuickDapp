@@ -112,6 +112,7 @@ jobs:
     needs: release
     if: ${{ !inputs.dry_run }}
     uses: ./.github/workflows/docker-website.yml
+    secrets: inherit
     permissions:
       contents: read
       packages: write
