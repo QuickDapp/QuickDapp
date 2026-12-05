@@ -1,0 +1,81 @@
+name: Docker Build & Deploy (Demo)
+
+on:
+  workflow_dispatch:
+  workflow_call:
+
+env:
+  DEMO_APP_ID: a3e1dbaa-37d9-4814-b1f2-b0bf53f039ef
+  DEMO_DB_CLUSTER_ID: 2a21dfc6-f088-4591-86b2-cb40767417bb
+  DEMO_DB_NAME: quickdapp_demo
+  DEMO_DB_USER: quickdapp_demo
+  DEMO_IMAGE: registry.digitalocean.com/quickdapp/quickdapp-demo
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+
+    permissions:
+      contents: read
+
+    steps:
+    - name: Checkout code
+      uses: actions/checkout@v4
+
+    - name: Setup Bun
+      uses: oven-sh/setup-bun@v2
+      with:
+        bun-version: latest
+
+    - name: Install dependencies
+      run: bun install --frozen-lockfile
+      working-directory: packages/base
+
+    - name: Build binaries
+      run: bun run build --bundle
+      working-directory: packages/base
+
+    - name: Install doctl
+      uses: digitalocean/action-doctl@v2
+      with:
+        token: ${{ secrets.DIGITALOCEAN_API_TOKEN }}
+
+    - name: Log in to DigitalOcean Container Registry
+      run: doctl registry login --expiry-seconds 1200
+
+    - name: Set up Docker Buildx
+      uses: docker/setup-buildx-action@v3
+
+    - name: Build and push Docker image
+      uses: docker/build-push-action@v6
+      with:
+        context: packages/base
+        push: true
+        platforms: linux/amd64
+        tags: |
+          ${{ env.DEMO_IMAGE }}:${{ github.sha }}
+          ${{ env.DEMO_IMAGE }}:latest
+
+    - name: Run database migrations
+      working-directory: packages/base
+      run: |
+        read -r host port < <(doctl databases connection "$DEMO_DB_CLUSTER_ID" --format Host,Port --no-header)
+        password=$(doctl databases user get "$DEMO_DB_CLUSTER_ID" "$DEMO_DB_USER" --format Password --no-header)
+        echo "::add-mask::$password"
+        encoded=$(python3 -c 'import sys, urllib.parse; print(urllib.parse.quote(sys.argv[1], safe=""))' "$password")
+        echo "::add-mask::$encoded"
+        DATABASE_URL="postgresql://${DEMO_DB_USER}:${encoded}@${host}:${port}/${DEMO_DB_NAME}?sslmode=require" \
+          bunx drizzle-kit migrate
+
+    - name: Deploy new image to the demo app
+      run: |
+        doctl apps spec get "$DEMO_APP_ID" --format json > spec.json
+        python3 - "${{ github.sha }}" <<'EOF'
+        import json, sys
+        spec = json.load(open("spec.json"))
+        for service in spec["services"]:
+            service["image"]["tag"] = sys.argv[1]
+        json.dump(spec, open("spec.json", "w"))
+        EOF
+        doctl apps update "$DEMO_APP_ID" --spec spec.json --wait --format ID --no-header
+        rm spec.json
