@@ -157,7 +157,7 @@ function generateLlmTxt(pages: Record<string, DocPage>, tag: string): string {
 }
 
 function generateSitemap(pagePaths: string[], lastmod: string): string {
-  const baseUrl = "https://quickdapp.xyz"
+  const baseUrl = "https://quickdapp.hiddentao.com"
   const urls = ["  <url>", `    <loc>${baseUrl}/</loc>`, "  </url>"]
 
   for (const pagePath of pagePaths) {

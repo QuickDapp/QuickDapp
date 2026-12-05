@@ -4,7 +4,7 @@
 
 This package contains the **documentation** for QuickDapp, built with [Retype](https://retype.com/).
 
-**Live Site**: https://quickdapp.xyz/docs
+**Live Site**: https://quickdapp.hiddentao.com/docs
 
 ---
 

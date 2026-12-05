@@ -1,6 +1,6 @@
 # QuickDapp Website
 
-Marketing website for QuickDapp at [quickdapp.xyz](https://quickdapp.xyz). Includes landing page, feature overview, versioned docs hosting, and live GitHub stats.
+Marketing website for QuickDapp at [quickdapp.hiddentao.com](https://quickdapp.hiddentao.com). Includes landing page, feature overview, versioned docs hosting, and live GitHub stats.
 
 ## Development
 

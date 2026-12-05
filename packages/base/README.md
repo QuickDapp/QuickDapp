@@ -49,12 +49,12 @@ bun run dev
 
 ## Documentation
 
-- [Full documentation](https://quickdapp.xyz/docs)
-- [Website](https://quickdapp.xyz)
+- [Full documentation](https://quickdapp.hiddentao.com/docs)
+- [Website](https://quickdapp.hiddentao.com)
 
 ### LLM-Friendly Docs
 
-Machine-readable documentation is available at [quickdapp.xyz/llms.txt](https://quickdapp.xyz/llms.txt).
+Machine-readable documentation is available at [quickdapp.hiddentao.com/llms.txt](https://quickdapp.hiddentao.com/llms.txt).
 
 ## License
 

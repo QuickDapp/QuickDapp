@@ -21,7 +21,7 @@ export const DemoLink: React.FC<PropsWithChildren<PropsWithClassName>> = ({
     <a
       className={className}
       aria-label="demo site"
-      href="https://demo.quickdapp.xyz"
+      href="https://demo.quickdapp.hiddentao.com"
     >
       {children || "Demo"}
     </a>
@@ -73,11 +73,7 @@ export const HelpLink: React.FC<PropsWithChildren<PropsWithClassName>> = ({
   children,
 }) => {
   return (
-    <a
-      className={className}
-      aria-label="help"
-      href="mailto:support@quickdapp.xyz"
-    >
+    <a className={className} aria-label="help" href="mailto:ram@hiddentao.com">
       {children || "Help"}
     </a>
   )

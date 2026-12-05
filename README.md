@@ -23,17 +23,17 @@ npx @quickdapp/cli create my-project
 |---------|-------------|
 | [packages/base](./packages/base) | Base boilerplate — full-stack TypeScript app with auth, database, workers, and GraphQL |
 | [packages/variant-web3](./packages/variant-web3) | Web3 variant — adds wallet auth (SIWE), smart contracts, and chain monitoring |
-| [packages/website](./packages/website) | [quickdapp.xyz](https://quickdapp.xyz) — an example project built with QuickDapp |
+| [packages/website](./packages/website) | [quickdapp.hiddentao.com](https://quickdapp.hiddentao.com) — an example project built with QuickDapp |
 | [packages/cli](./packages/cli) | `create-quickdapp` CLI tool for scaffolding projects |
-| [packages/docs](./packages/docs) | Documentation source for [quickdapp.xyz/docs](https://quickdapp.xyz/docs) |
+| [packages/docs](./packages/docs) | Documentation source for [quickdapp.hiddentao.com/docs](https://quickdapp.hiddentao.com/docs) |
 
 Each package (base, variant-web3, website) is a standalone codebase — not interdependent workspace packages. They can be developed, built, and deployed independently.
 
 ## Documentation
 
-- [Full documentation](https://quickdapp.xyz/docs)
-- [Website](https://quickdapp.xyz)
-- [LLM-friendly docs](https://quickdapp.xyz/llms.txt)
+- [Full documentation](https://quickdapp.hiddentao.com/docs)
+- [Website](https://quickdapp.hiddentao.com)
+- [LLM-friendly docs](https://quickdapp.hiddentao.com/llms.txt)
 
 ## License
 

@@ -1,6 +1,6 @@
 # @quickdapp/cli
 
-CLI tool to scaffold new [QuickDapp](https://quickdapp.xyz) projects.
+CLI tool to scaffold new [QuickDapp](https://quickdapp.hiddentao.com) projects.
 
 QuickDapp is a production-ready full-stack TypeScript boilerplate — authentication, PostgreSQL database, GraphQL API, background workers, and a polished React frontend — so you can skip the setup and start building. Available as a base package or with Web3 integration (wallet auth, smart contracts, chain monitoring).
 
@@ -39,7 +39,7 @@ bunx @quickdapp/cli create my-project --variant web3
 
 ## Documentation
 
-See the [CLI documentation](https://quickdapp.xyz/docs/getting-started) for a full getting started guide.
+See the [CLI documentation](https://quickdapp.hiddentao.com/docs/getting-started) for a full getting started guide.
 
 ## License
 

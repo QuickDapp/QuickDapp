@@ -12,7 +12,7 @@ export const Footer = () => {
           ©️ 2026.
         </p>
         <p className="">
-          Built with <a href="https://quickdapp.xyz">QuickDapp</a>
+          Built with <a href="https://quickdapp.hiddentao.com">QuickDapp</a>
         </p>
       </div>
       <ul className="list-none">

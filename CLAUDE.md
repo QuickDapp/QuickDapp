@@ -4,7 +4,7 @@ This is NOT a traditional monorepo with shared dependencies and interdependent p
 
 ## Documentation
 
-The docs base URL is always `https://quickdapp.xyz/docs`. All documentation references across packages should use this base URL.
+The docs base URL is always `https://quickdapp.hiddentao.com/docs`. All documentation references across packages should use this base URL.
 
 ## Structure
 
@@ -12,7 +12,7 @@ The docs base URL is always `https://quickdapp.xyz/docs`. All documentation refe
 packages/
 ├── base/           # Base QuickDapp - the foundation (no Web3)
 ├── variant-web3/   # Web3 variant - derivation of base with blockchain support
-├── website/        # Marketing website - derivation of base for quickdapp.xyz
+├── website/        # Marketing website - derivation of base for quickdapp.hiddentao.com
 ├── cli/            # create-quickdapp CLI tool (the only published package)
 └── docs/           # Documentation
 ```
