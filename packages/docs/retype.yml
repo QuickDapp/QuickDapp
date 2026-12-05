@@ -1,13 +1,13 @@
 input: .
 output: .retype
-url: https://quickdapp.xyz/docs
+url: https://quickdapp.hiddentao.com/docs
 branding:
   title: QuickDapp
   logo: static/logo.png
 links:
-- text: QuickDapp.xyz
+- text: QuickDapp
   icon: home
-  link: https://quickdapp.xyz
+  link: https://quickdapp.hiddentao.com
 - text: GitHub
   icon: mark-github
   link: https://github.com/QuickDapp/QuickDapp
@@ -17,7 +17,7 @@ editor:
 meta:
   title: " | QuickDapp"
 footer:
-  copyright: "&copy; Copyright {{ year }} [QuickDapp](https://quickdapp.xyz). All rights reserved."
+  copyright: "&copy; Copyright {{ year }} [QuickDapp](https://quickdapp.hiddentao.com). All rights reserved."
   links:
-    - text: quickdapp.xyz
-      link: https://quickdapp.xyz
+    - text: quickdapp.hiddentao.com
+      link: https://quickdapp.hiddentao.com

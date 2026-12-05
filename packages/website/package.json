@@ -34,7 +34,7 @@
     "@graphql-codegen/typescript": "^4.0.1",
     "@graphql-codegen/typescript-resolvers": "^5.0.0",
     "@hiddentao/zip-json": "^1.1.0",
-    "@playwright/test": "^1.57.0",
+    "@playwright/test": "^1.65.2",
     "@tailwindcss/vite": "^4.0.0-alpha.19",
     "@types/bun": "latest",
     "@types/hast": "^3.0.0",

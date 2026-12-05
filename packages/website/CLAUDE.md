@@ -8,7 +8,7 @@ This is the **marketing website** for QuickDapp - a simple landing page showcasi
 
 ## Documentation
 
-For comprehensive framework documentation, fetch the LLM-friendly docs from https://quickdapp.xyz/llms.txt — this page lists `llms.txt` files for each QuickDapp version. To get documentation matching this codebase, check the `version` field in `package.json` and fetch `https://quickdapp.xyz/docs-versions/{version}/llms.txt`. If unable to determine the version, use the latest version listed.
+For comprehensive framework documentation, fetch the LLM-friendly docs from https://quickdapp.hiddentao.com/llms.txt — this page lists `llms.txt` files for each QuickDapp version. To get documentation matching this codebase, check the `version` field in `package.json` and fetch `https://quickdapp.hiddentao.com/docs-versions/{version}/llms.txt`. If unable to determine the version, use the latest version listed.
 
 ---
 

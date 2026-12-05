@@ -82,7 +82,9 @@ export function App() {
                       <footer>
                         <p className="text-xs p-4">
                           Built with{" "}
-                          <a href="https://quickdapp.xyz">QuickDapp</a>
+                          <a href="https://quickdapp.hiddentao.com">
+                            QuickDapp
+                          </a>
                         </p>
                       </footer>
                     </BrowserRouter>

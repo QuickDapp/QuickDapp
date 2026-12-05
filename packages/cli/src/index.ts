@@ -32,7 +32,7 @@ function getSampleContractsUrl(): string {
 }
 
 function getDocsBase(): string {
-  return process.env.QUICKDAPP_DOCS_BASE ?? "https://quickdapp.xyz"
+  return process.env.QUICKDAPP_DOCS_BASE ?? "https://quickdapp.hiddentao.com"
 }
 
 async function fetchWithTimeout(url: string, timeoutMs: number): Promise<Response> {
@@ -268,7 +268,7 @@ async function createProject(
     console.log(`  bun run db push`)
     console.log(`  bun run dev`)
     console.log(`\n💡 Using an AI code editor? Install the QuickDapp LLM plugin for a better experience:`)
-    console.log(`   https://quickdapp.xyz/docs/latest/vibe-coding/llm-plugins`)
+    console.log(`   https://quickdapp.hiddentao.com/docs/latest/vibe-coding/llm-plugins`)
   } catch (error) {
     console.error(
       "\nError:",

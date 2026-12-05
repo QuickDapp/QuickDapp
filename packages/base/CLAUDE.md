@@ -10,7 +10,7 @@ This is the base package - the foundation for QuickDapp projects without Web3 fe
 
 ## Documentation
 
-When planning or making changes to the codebase, refer to `.docs/llms.txt` in this project's root directory — it contains the full QuickDapp documentation for the installed version. If the file is missing, fetch it from `https://quickdapp.xyz/docs-versions/{version}/llms.txt` where `{version}` matches the `version` field in `package.json`.
+When planning or making changes to the codebase, refer to `.docs/llms.txt` in this project's root directory — it contains the full QuickDapp documentation for the installed version. If the file is missing, fetch it from `https://quickdapp.hiddentao.com/docs-versions/{version}/llms.txt` where `{version}` matches the `version` field in `package.json`.
 
 ---
 
